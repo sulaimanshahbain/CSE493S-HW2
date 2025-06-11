@@ -1,0 +1,11 @@
+number of parameters: 0.20M
+num decayed parameter tensors: 6, with 202,624 parameters
+num non-decayed parameter tensors: 10, with 1,920 parameters
+using fused AdamW: False
+[  1000] train_loss=0.2077  val=0.2046/0.920  test_acc=0.919
+[  2000] train_loss=0.2063  val=0.2040/0.920  test_acc=0.920
+[  3000] train_loss=0.2065  val=0.2041/0.918  test_acc=0.919
+[  4000] train_loss=0.2020  val=0.2035/0.920  test_acc=0.921
+[  5000] train_loss=0.2043  val=0.2035/0.920  test_acc=0.920
+[  6000] train_loss=0.2041  val=0.2037/0.920  test_acc=0.920
+model saved → ckpts/div_p97_L1_seed0.pt

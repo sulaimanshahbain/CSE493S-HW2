@@ -1,0 +1,6 @@
+[  1000] train_loss=0.2036  val=0.2010/0.922  test_acc=0.922
+[  2000] train_loss=0.1363  val=0.1228/0.955  test_acc=0.954
+[  3000] train_loss=0.0593  val=0.0371/0.993  test_acc=0.992
+[  4000] train_loss=0.0448  val=0.0178/0.997  test_acc=0.996
+[  5000] train_loss=0.0249  val=0.0080/0.999  test_acc=0.999
+[  6000] train_loss=0.0129  val=0.0040/0.999  test_acc=0.999
